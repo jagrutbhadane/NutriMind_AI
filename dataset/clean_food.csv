@@ -1,0 +1,972 @@
+Food,Category,Calories,Protein,Carbs,Fat,Fiber
+Brie,dairy,334,21,0.5,28,0
+Butter,dairy,717,0.9,0.1,81,0
+Buttermilk,dairy,40,3.3,4.8,0.9,0
+"Buttermilk, low-fat",dairy,28,3.3,4.8,0.3,0
+Cheddar cheese,dairy,403,25,1.3,33,0
+Condensed milk,dairy,321,7.9,54,8.7,0
+Cottage cheese,dairy,98,11,3.4,4.3,0
+"Cottage cheese, low-fat",dairy,69,11,3.4,1.5,0
+Cream,dairy,340,2.1,2.8,36,0
+Cream cheese,dairy,342,6,4.1,34,0
+Curd,dairy,61,3.5,4.7,3.3,0
+"Curd, low-fat",dairy,43,3.5,4.7,1.2,0
+Feta cheese,dairy,264,14,4.1,21,0
+Ghee,dairy,900,0,0,100,0
+Gouda,dairy,356,25,2.2,27,0
+Greek yogurt,dairy,59,10,3.6,0.4,0
+"Greek yogurt, low-fat",dairy,41,10,3.6,0.1,0
+Halloumi,dairy,321,22,2.2,25,0
+Ice cream,dairy,207,3.5,24,11,0.7
+Kefir,dairy,65,3.4,4.7,3.5,0
+"Kefir, low-fat",dairy,46,3.4,4.7,1.2,0
+Khoa,dairy,421,18,22,28,0
+Labneh,dairy,150,8,4,10,0
+Mascarpone,dairy,429,4.8,3.7,44,0
+Milk,dairy,61,3.2,4.8,3.3,0
+"Milk, low-fat",dairy,43,3.2,4.8,1.2,0
+Mozzarella,dairy,280,28,3.1,17,0
+Paneer,dairy,265,18,1.2,21,0
+Parmesan,dairy,431,38,4.1,29,0
+Ricotta,dairy,174,11,3.0,13,0
+Skimmed milk powder,dairy,357,36,52,1,0
+Sour cream,dairy,198,2.4,4.6,19,0
+Whipping cream,dairy,340,2.8,2.8,36,0
+Whole milk powder,dairy,496,26,38,27,0
+Almond milk,dairy alternative,15,0.6,0.3,1.2,0.2
+"Almond milk, sweetened",dairy alternative,60,0.6,10.3,1.2,0.2
+Cashew milk,dairy alternative,25,0.6,2.2,1.5,0.2
+"Cashew milk, sweetened",dairy alternative,70,0.6,12.2,1.5,0.2
+Coconut milk,dairy alternative,230,2.3,6,24,0
+"Coconut milk, sweetened",dairy alternative,275,2.3,16,24,0
+Coconut yogurt,dairy alternative,120,1.5,8,10,0
+"Coconut yogurt, sweetened",dairy alternative,165,1.5,18,10,0
+Oat milk,dairy alternative,47,1.0,7.0,1.5,0.8
+"Oat milk, sweetened",dairy alternative,92,1.0,17.0,1.5,0.8
+Rice milk,dairy alternative,47,0.3,9.2,1.0,0.3
+"Rice milk, sweetened",dairy alternative,92,0.3,19.2,1.0,0.3
+Soy milk,dairy alternative,54,3.3,6.3,1.8,0.6
+"Soy milk, sweetened",dairy alternative,99,3.3,16.3,1.8,0.6
+Soy yogurt,dairy alternative,54,3.5,6,1.8,0
+"Soy yogurt, sweetened",dairy alternative,99,3.5,16,1.8,0
+Vegan cheese,dairy alternative,260,5,20,19,1
+"Vegan cheese, sweetened",dairy alternative,305,5,30,19,1
+Dates,dried fruits,277,1.8,75,0.2,6.7
+"Dates, candied",dried fruits,322,1.8,85,0.2,6.7
+Desiccated coconut,dried fruits,660,6.9,24,65.0,14.9
+"Desiccated coconut, candied",dried fruits,705,6.9,34,65.0,14.9
+Dried apple rings,dried fruits,243,1.1,65,0.3,9.5
+"Dried apple rings, candied",dried fruits,288,1.1,75,0.3,9.5
+Dried apricot,dried fruits,241,3.4,63,0.5,7.3
+"Dried apricot, candied",dried fruits,286,3.4,73,0.5,7.3
+Dried banana,dried fruits,346,2.3,92,1.0,4.0
+"Dried banana, candied",dried fruits,391,2.3,102,1.0,4.0
+Dried cranberries,dried fruits,308,0.1,82,1.4,5.3
+"Dried cranberries, candied",dried fruits,353,0.1,92,1.4,5.3
+Dried figs,dried fruits,249,3.3,64,0.9,9.8
+"Dried figs, candied",dried fruits,294,3.3,74,0.9,9.8
+Dried mango,dried fruits,319,2.3,80,1.0,3.0
+"Dried mango, candied",dried fruits,364,2.3,90,1.0,3.0
+Prunes,dried fruits,240,2.2,64,0.4,7.1
+"Prunes, candied",dried fruits,285,2.2,74,0.4,7.1
+Raisins,dried fruits,299,3.1,79,0.5,3.7
+"Raisins, candied",dried fruits,344,3.1,89,0.5,3.7
+Sultanas,dried fruits,300,3.0,79,0.5,3.5
+"Sultanas, candied",dried fruits,345,3.0,89,0.5,3.5
+Duck egg,eggs,185,12.8,1.5,13.8,0
+Egg,eggs,143,12.6,0.7,9.5,0
+Egg white,eggs,52,10.9,0.7,0.2,0
+Egg yolk,eggs,322,15.9,3.6,26.5,0
+"Egg, boiled",eggs,136,12.6,0.7,9.0,0
+"Egg, fried",eggs,228,12.6,0.7,17.5,0
+"Egg, poached",eggs,140,12.6,0.7,9.5,0
+"Egg, scrambled",eggs,188,12.6,0.7,13.5,0
+Quail egg,eggs,158,13.1,0.4,11.1,0
+Amla,fruit,44,0.9,10,0.6,4.3
+"Amla, canned",fruit,74,0.9,17,0.6,3.4
+"Amla, frozen",fruit,44,0.9,10,0.6,4.3
+"Amla, juice",fruit,20,0.5,4.5,0.1,0.4
+Apple,fruit,52,0.3,14,0.2,2.4
+"Apple, canned",fruit,82,0.3,21,0.2,1.9
+"Apple, frozen",fruit,52,0.3,14,0.2,2.4
+"Apple, juice",fruit,23,0.1,6.3,0.0,0.2
+Apricot,fruit,48,1.4,11,0.4,2.0
+"Apricot, canned",fruit,78,1.4,18,0.4,1.6
+"Apricot, frozen",fruit,48,1.4,11,0.4,2.0
+"Apricot, juice",fruit,22,0.7,5.0,0.1,0.2
+Avocado,fruit,160,2.0,9,14.7,6.7
+"Avocado, canned",fruit,190,2.0,16,14.7,5.4
+"Avocado, frozen",fruit,160,2.0,9,14.7,6.7
+"Avocado, juice",fruit,72,1.0,4.0,2.9,0.7
+Banana,fruit,89,1.1,23,0.3,2.6
+"Banana, canned",fruit,119,1.1,30,0.3,2.1
+"Banana, frozen",fruit,89,1.1,23,0.3,2.6
+"Banana, juice",fruit,40,0.6,10.3,0.1,0.3
+Blackberry,fruit,43,1.4,10,0.5,5.3
+"Blackberry, canned",fruit,73,1.4,17,0.5,4.2
+"Blackberry, frozen",fruit,43,1.4,10,0.5,5.3
+"Blackberry, juice",fruit,19,0.7,4.5,0.1,0.5
+Blueberry,fruit,57,0.7,14,0.3,2.4
+"Blueberry, canned",fruit,87,0.7,21,0.3,1.9
+"Blueberry, frozen",fruit,57,0.7,14,0.3,2.4
+"Blueberry, juice",fruit,26,0.3,6.3,0.1,0.2
+Cherry,fruit,63,1.1,16,0.2,2.1
+"Cherry, canned",fruit,93,1.1,23,0.2,1.7
+"Cherry, frozen",fruit,63,1.1,16,0.2,2.1
+"Cherry, juice",fruit,28,0.6,7.2,0.0,0.2
+Chikoo,fruit,83,0.4,20,1.1,5.3
+"Chikoo, canned",fruit,113,0.4,27,1.1,4.2
+"Chikoo, frozen",fruit,83,0.4,20,1.1,5.3
+"Chikoo, juice",fruit,37,0.2,9.0,0.2,0.5
+Coconut,fruit,354,3.3,15,33.5,9.0
+Cranberry,fruit,46,0.4,12,0.1,4.6
+"Cranberry, canned",fruit,76,0.4,19,0.1,3.7
+"Cranberry, frozen",fruit,46,0.4,12,0.1,4.6
+"Cranberry, juice",fruit,21,0.2,5.4,0.0,0.5
+Custard apple,fruit,94,2.1,24,0.3,4.4
+"Custard apple, canned",fruit,124,2.1,31,0.3,3.5
+"Custard apple, frozen",fruit,94,2.1,24,0.3,4.4
+"Custard apple, juice",fruit,42,1.1,10.8,0.1,0.4
+Dragon fruit,fruit,60,1.2,13,0,3.0
+"Dragon fruit, canned",fruit,90,1.2,20,0,2.4
+"Dragon fruit, frozen",fruit,60,1.2,13,0,3.0
+"Dragon fruit, juice",fruit,27,0.6,5.9,0,0.3
+Fig,fruit,74,0.8,19,0.3,2.9
+"Fig, canned",fruit,104,0.8,26,0.3,2.3
+"Fig, frozen",fruit,74,0.8,19,0.3,2.9
+"Fig, juice",fruit,33,0.4,8.6,0.1,0.3
+Grapes,fruit,69,0.7,18,0.2,0.9
+"Grapes, canned",fruit,99,0.7,25,0.2,0.7
+"Grapes, frozen",fruit,69,0.7,18,0.2,0.9
+"Grapes, juice",fruit,31,0.3,8.1,0.0,0.1
+Guava,fruit,68,2.6,14,1.0,5.4
+"Guava, canned",fruit,98,2.6,21,1.0,4.3
+"Guava, frozen",fruit,68,2.6,14,1.0,5.4
+"Guava, juice",fruit,31,1.3,6.3,0.2,0.5
+Jackfruit,fruit,95,1.7,23,0.6,1.5
+"Jackfruit, canned",fruit,125,1.7,30,0.6,1.2
+"Jackfruit, frozen",fruit,95,1.7,23,0.6,1.5
+"Jackfruit, juice",fruit,43,0.8,10.3,0.1,0.2
+Jamun,fruit,62,0.7,15.6,0.2,0.4
+"Jamun, canned",fruit,92,0.7,22.6,0.2,0.3
+"Jamun, frozen",fruit,62,0.7,15.6,0.2,0.4
+"Jamun, juice",fruit,28,0.3,7.0,0.0,0.0
+Kiwi,fruit,61,1.1,15,0.5,3.0
+"Kiwi, canned",fruit,91,1.1,22,0.5,2.4
+"Kiwi, frozen",fruit,61,1.1,15,0.5,3.0
+"Kiwi, juice",fruit,27,0.6,6.8,0.1,0.3
+Lemon,fruit,29,1.1,9,0.3,2.8
+"Lemon, canned",fruit,59,1.1,16,0.3,2.2
+"Lemon, frozen",fruit,29,1.1,9,0.3,2.8
+"Lemon, juice",fruit,13,0.6,4.0,0.1,0.3
+Lime,fruit,30,0.7,11,0.2,2.8
+"Lime, canned",fruit,60,0.7,18,0.2,2.2
+"Lime, frozen",fruit,30,0.7,11,0.2,2.8
+"Lime, juice",fruit,14,0.3,5.0,0.0,0.3
+Litchi,fruit,66,0.8,17,0.4,1.3
+"Litchi, canned",fruit,96,0.8,24,0.4,1.0
+"Litchi, frozen",fruit,66,0.8,17,0.4,1.3
+"Litchi, juice",fruit,30,0.4,7.7,0.1,0.1
+Mango,fruit,60,0.8,15,0.4,1.6
+"Mango, canned",fruit,90,0.8,22,0.4,1.3
+"Mango, frozen",fruit,60,0.8,15,0.4,1.6
+"Mango, juice",fruit,27,0.4,6.8,0.1,0.2
+Muskmelon,fruit,34,0.8,8,0.2,0.9
+"Muskmelon, canned",fruit,64,0.8,15,0.2,0.7
+"Muskmelon, frozen",fruit,34,0.8,8,0.2,0.9
+"Muskmelon, juice",fruit,15,0.4,3.6,0.0,0.1
+Orange,fruit,47,0.9,12,0.1,2.4
+"Orange, canned",fruit,77,0.9,19,0.1,1.9
+"Orange, frozen",fruit,47,0.9,12,0.1,2.4
+"Orange, juice",fruit,21,0.5,5.4,0.0,0.2
+Papaya,fruit,43,0.5,11,0.3,1.7
+"Papaya, canned",fruit,73,0.5,18,0.3,1.4
+"Papaya, frozen",fruit,43,0.5,11,0.3,1.7
+"Papaya, juice",fruit,19,0.2,5.0,0.1,0.2
+Passion fruit,fruit,97,2.2,23,0.7,10.4
+"Passion fruit, canned",fruit,127,2.2,30,0.7,8.3
+"Passion fruit, frozen",fruit,97,2.2,23,0.7,10.4
+"Passion fruit, juice",fruit,44,1.1,10.3,0.1,1.0
+Peach,fruit,39,0.9,10,0.3,1.5
+"Peach, canned",fruit,69,0.9,17,0.3,1.2
+"Peach, frozen",fruit,39,0.9,10,0.3,1.5
+"Peach, juice",fruit,18,0.5,4.5,0.1,0.2
+Pear,fruit,57,0.4,15,0.1,3.1
+"Pear, canned",fruit,87,0.4,22,0.1,2.5
+"Pear, frozen",fruit,57,0.4,15,0.1,3.1
+"Pear, juice",fruit,26,0.2,6.8,0.0,0.3
+Persimmon,fruit,70,0.6,18,0.2,3.6
+"Persimmon, canned",fruit,100,0.6,25,0.2,2.9
+"Persimmon, frozen",fruit,70,0.6,18,0.2,3.6
+"Persimmon, juice",fruit,32,0.3,8.1,0.0,0.4
+Pineapple,fruit,50,0.5,13,0.1,1.4
+"Pineapple, canned",fruit,80,0.5,20,0.1,1.1
+"Pineapple, frozen",fruit,50,0.5,13,0.1,1.4
+"Pineapple, juice",fruit,22,0.2,5.9,0.0,0.1
+Pink guava,fruit,68,2.6,14,1.0,5.4
+"Pink guava, canned",fruit,98,2.6,21,1.0,4.3
+"Pink guava, frozen",fruit,68,2.6,14,1.0,5.4
+"Pink guava, juice",fruit,31,1.3,6.3,0.2,0.5
+Plum,fruit,46,0.7,11,0.3,1.4
+"Plum, canned",fruit,76,0.7,18,0.3,1.1
+"Plum, frozen",fruit,46,0.7,11,0.3,1.4
+"Plum, juice",fruit,21,0.3,5.0,0.1,0.1
+Pomegranate,fruit,83,1.7,19,1.2,4.0
+"Pomegranate, canned",fruit,113,1.7,26,1.2,3.2
+"Pomegranate, frozen",fruit,83,1.7,19,1.2,4.0
+"Pomegranate, juice",fruit,37,0.8,8.6,0.2,0.4
+Raspberry,fruit,52,1.2,12,0.7,6.5
+"Raspberry, canned",fruit,82,1.2,19,0.7,5.2
+"Raspberry, frozen",fruit,52,1.2,12,0.7,6.5
+"Raspberry, juice",fruit,23,0.6,5.4,0.1,0.7
+Sapota,fruit,83,0.4,20,1.1,5.3
+"Sapota, canned",fruit,113,0.4,27,1.1,4.2
+"Sapota, frozen",fruit,83,0.4,20,1.1,5.3
+"Sapota, juice",fruit,37,0.2,9.0,0.2,0.5
+Star fruit,fruit,31,1.0,7,0.3,2.8
+"Star fruit, canned",fruit,61,1.0,14,0.3,2.2
+"Star fruit, frozen",fruit,31,1.0,7,0.3,2.8
+"Star fruit, juice",fruit,14,0.5,3.1,0.1,0.3
+Strawberry,fruit,32,0.7,8,0.3,2.0
+"Strawberry, canned",fruit,62,0.7,15,0.3,1.6
+"Strawberry, frozen",fruit,32,0.7,8,0.3,2.0
+"Strawberry, juice",fruit,14,0.3,3.6,0.1,0.2
+Sweet lime,fruit,43,0.8,9,0.3,2.2
+"Sweet lime, canned",fruit,73,0.8,16,0.3,1.8
+"Sweet lime, frozen",fruit,43,0.8,9,0.3,2.2
+"Sweet lime, juice",fruit,19,0.4,4.0,0.1,0.2
+Tamarind,fruit,239,2.8,63,0.6,5.1
+"Tamarind, canned",fruit,269,2.8,70,0.6,4.1
+Tangerine,fruit,53,0.8,13,0.3,1.8
+"Tangerine, canned",fruit,83,0.8,20,0.3,1.4
+"Tangerine, frozen",fruit,53,0.8,13,0.3,1.8
+"Tangerine, juice",fruit,24,0.4,5.9,0.1,0.2
+Watermelon,fruit,30,0.6,8,0.2,0.4
+"Watermelon, canned",fruit,60,0.6,15,0.2,0.3
+"Watermelon, frozen",fruit,30,0.6,8,0.2,0.4
+"Watermelon, juice",fruit,14,0.3,3.6,0.0,0.0
+Barley,grains & cereals,123,2.3,28,0.4,3.8
+"Barley, baked",grains & cereals,129,2.5,28,0.4,3.8
+"Barley, fried",grains & cereals,208,2.3,28.8,8.4,3.8
+"Barley, roasted",grains & cereals,125,2.3,28,0.4,3.8
+"Barley, steamed",grains & cereals,119,2.3,28,0.4,3.8
+"Barley, toasted",grains & cereals,127,2.3,28,0.4,3.8
+Basmati rice,grains & cereals,121,3.5,25,0.4,0.4
+"Basmati rice, baked",grains & cereals,127,3.8,25,0.4,0.4
+"Basmati rice, fried",grains & cereals,206,3.5,25.8,8.4,0.4
+"Basmati rice, roasted",grains & cereals,123,3.5,25,0.4,0.4
+"Basmati rice, steamed",grains & cereals,117,3.5,25,0.4,0.4
+"Basmati rice, toasted",grains & cereals,125,3.5,25,0.4,0.4
+Brown rice,grains & cereals,123,2.7,26,1.0,1.8
+"Brown rice, baked",grains & cereals,129,2.9,26,1.0,1.8
+"Brown rice, fried",grains & cereals,208,2.7,26.8,9.0,1.8
+"Brown rice, roasted",grains & cereals,125,2.7,26,1.1,1.8
+"Brown rice, steamed",grains & cereals,119,2.7,26,1.0,1.8
+"Brown rice, toasted",grains & cereals,127,2.7,26,1.0,1.8
+Buckwheat,grains & cereals,92,3.4,20,0.6,2.7
+"Buckwheat, baked",grains & cereals,97,3.7,20,0.6,2.7
+"Buckwheat, fried",grains & cereals,177,3.4,20.6,8.6,2.7
+"Buckwheat, roasted",grains & cereals,94,3.4,20,0.6,2.7
+"Buckwheat, steamed",grains & cereals,89,3.4,20,0.6,2.7
+"Buckwheat, toasted",grains & cereals,95,3.4,20,0.6,2.7
+Chapati,grains & cereals,297,9.7,61,3.7,8
+"Chapati, toasted",grains & cereals,306,9.7,61,3.7,8
+Corn flakes,grains & cereals,357,7.5,84,0.4,3
+Cornmeal,grains & cereals,370,8.1,76,3.6,7.3
+Couscous,grains & cereals,112,3.8,23,0.2,1.4
+"Couscous, baked",grains & cereals,118,4.1,23,0.2,1.4
+"Couscous, fried",grains & cereals,197,3.8,23.7,8.2,1.4
+"Couscous, roasted",grains & cereals,114,3.8,23,0.2,1.4
+"Couscous, steamed",grains & cereals,109,3.8,23,0.2,1.4
+"Couscous, toasted",grains & cereals,115,3.8,23,0.2,1.4
+Croissant,grains & cereals,406,8.2,46,21,2.6
+"Croissant, toasted",grains & cereals,418,8.2,46,21,2.6
+Dosa,grains & cereals,168,3.9,28,4.5,1.6
+"Dosa, toasted",grains & cereals,173,3.9,28,4.5,1.6
+Egg noodles,grains & cereals,138,4.5,25,2.1,1.2
+"Egg noodles, baked",grains & cereals,145,4.9,25,2.1,1.2
+"Egg noodles, fried",grains & cereals,223,4.5,25.8,10.1,1.2
+"Egg noodles, roasted",grains & cereals,141,4.5,25,2.2,1.2
+"Egg noodles, steamed",grains & cereals,134,4.5,25,2.1,1.2
+"Egg noodles, toasted",grains & cereals,142,4.5,25,2.1,1.2
+Finger millet,grains & cereals,328,7.3,72,1.3,11.5
+Granola,grains & cereals,471,10,64,20,6.0
+"Granola, toasted",grains & cereals,485,10,64,20,6.0
+Idli,grains & cereals,58,2.0,12,0.4,0.6
+"Idli, steamed",grains & cereals,56,2.0,12,0.4,0.6
+Muesli,grains & cereals,360,10,66,6,7
+"Muesli, toasted",grains & cereals,371,10,66,6,7
+Naan,grains & cereals,310,9,50,8,2.5
+"Naan, toasted",grains & cereals,319,9,50,8,2.5
+Oats,grains & cereals,389,17,66,7,10.6
+"Oats, toasted",grains & cereals,401,17,66,7,10.6
+Pancakes,grains & cereals,227,6.4,28,10,1.0
+"Pancakes, fried",grains & cereals,312,6.4,28.8,18,1.0
+Paratha,grains & cereals,326,7.5,45,13,3
+"Paratha, toasted",grains & cereals,336,7.5,45,13,3
+Pasta,grains & cereals,158,5.8,31,0.9,1.8
+"Pasta, baked",grains & cereals,166,6.3,31,0.9,1.8
+"Pasta, fried",grains & cereals,243,5.8,31.9,8.9,1.8
+"Pasta, roasted",grains & cereals,161,5.8,31,0.9,1.8
+"Pasta, steamed",grains & cereals,153,5.8,31,0.9,1.8
+"Pasta, toasted",grains & cereals,163,5.8,31,0.9,1.8
+Pearl millet,grains & cereals,119,3.5,24,1.0,1.3
+"Pearl millet, baked",grains & cereals,125,3.8,24,1.0,1.3
+"Pearl millet, fried",grains & cereals,204,3.5,24.7,9.0,1.3
+"Pearl millet, roasted",grains & cereals,121,3.5,24,1.1,1.3
+"Pearl millet, steamed",grains & cereals,115,3.5,24,1.0,1.3
+"Pearl millet, toasted",grains & cereals,123,3.5,24,1.0,1.3
+Plain bagel,grains & cereals,250,9.5,49,1.5,2.4
+"Plain bagel, toasted",grains & cereals,258,9.5,49,1.5,2.4
+Poha,grains & cereals,346,6.6,78,1.0,2.0
+"Poha, toasted",grains & cereals,356,6.6,78,1.0,2.0
+Puffed rice,grains & cereals,387,8.0,84,0.9,1.5
+Quinoa,grains & cereals,120,4.4,21,1.9,2.8
+"Quinoa, baked",grains & cereals,126,4.8,21,1.9,2.8
+"Quinoa, fried",grains & cereals,205,4.4,21.6,9.9,2.8
+"Quinoa, roasted",grains & cereals,122,4.4,21,2.0,2.8
+"Quinoa, steamed",grains & cereals,116,4.4,21,1.9,2.8
+"Quinoa, toasted",grains & cereals,124,4.4,21,1.9,2.8
+Rice noodles,grains & cereals,109,2.2,25,0.2,0.9
+"Rice noodles, baked",grains & cereals,114,2.4,25,0.2,0.9
+"Rice noodles, fried",grains & cereals,194,2.2,25.8,8.2,0.9
+"Rice noodles, roasted",grains & cereals,111,2.2,25,0.2,0.9
+"Rice noodles, steamed",grains & cereals,106,2.2,25,0.2,0.9
+"Rice noodles, toasted",grains & cereals,112,2.2,25,0.2,0.9
+Semolina,grains & cereals,360,12.7,73,1.1,3.9
+"Semolina, toasted",grains & cereals,371,12.7,73,1.1,3.9
+Sorghum,grains & cereals,329,10.6,72,3.5,6.3
+Upma,grains & cereals,150,3.5,24,4.5,1.5
+"Upma, fried",grains & cereals,235,3.5,24.7,12.5,1.5
+White bread,grains & cereals,265,9,49,3.2,2.7
+"White bread, toasted",grains & cereals,273,9,49,3.2,2.7
+White rice,grains & cereals,130,2.7,28,0.3,0.4
+"White rice, baked",grains & cereals,136,2.9,28,0.3,0.4
+"White rice, fried",grains & cereals,215,2.7,28.8,8.3,0.4
+"White rice, roasted",grains & cereals,133,2.7,28,0.3,0.4
+"White rice, steamed",grains & cereals,126,2.7,28,0.3,0.4
+"White rice, toasted",grains & cereals,134,2.7,28,0.3,0.4
+Whole wheat bread,grains & cereals,247,13,41,3.4,6.8
+"Whole wheat bread, toasted",grains & cereals,254,13,41,3.4,6.8
+Whole wheat flour,grains & cereals,340,13,72,2.5,10.7
+Whole wheat pasta,grains & cereals,150,5.5,30,1.0,4.5
+"Whole wheat pasta, baked",grains & cereals,158,5.9,30,1.0,4.5
+"Whole wheat pasta, fried",grains & cereals,235,5.5,30.9,9.0,4.5
+"Whole wheat pasta, roasted",grains & cereals,153,5.5,30,1.1,4.5
+"Whole wheat pasta, steamed",grains & cereals,146,5.5,30,1.0,4.5
+"Whole wheat pasta, toasted",grains & cereals,154,5.5,30,1.0,4.5
+Wild rice,grains & cereals,101,4.0,21,0.3,1.8
+"Wild rice, baked",grains & cereals,106,4.3,21,0.3,1.8
+"Wild rice, fried",grains & cereals,186,4.0,21.6,8.3,1.8
+"Wild rice, roasted",grains & cereals,103,4.0,21,0.3,1.8
+"Wild rice, steamed",grains & cereals,98,4.0,21,0.3,1.8
+"Wild rice, toasted",grains & cereals,104,4.0,21,0.3,1.8
+Black beans,legumes & pulses,132,8.9,24,0.5,8.7
+"Black beans, air-fried",legumes & pulses,152,9.1,24,3.5,8.7
+"Black beans, fried",legumes & pulses,217,8.9,24.7,8.5,8.7
+"Black beans, roasted",legumes & pulses,135,8.9,24,0.5,8.7
+"Black beans, steamed",legumes & pulses,128,8.9,24,0.5,8.7
+Black-eyed peas,legumes & pulses,116,8.0,21,0.5,6.5
+"Black-eyed peas, air-fried",legumes & pulses,136,8.2,21,3.5,6.5
+"Black-eyed peas, fried",legumes & pulses,201,8.0,21.6,8.5,6.5
+"Black-eyed peas, roasted",legumes & pulses,118,8.0,21,0.5,6.5
+"Black-eyed peas, steamed",legumes & pulses,113,8.0,21,0.5,6.5
+Chana dal,legumes & pulses,150,8.5,24,3.0,6.0
+"Chana dal, air-fried",legumes & pulses,170,8.7,24,6.0,6.0
+"Chana dal, fried",legumes & pulses,235,8.5,24.7,11.0,6.0
+"Chana dal, roasted",legumes & pulses,153,8.5,24,3.2,6.0
+"Chana dal, steamed",legumes & pulses,146,8.5,24,3.0,6.0
+Chickpea flour,legumes & pulses,387,22,58,6.7,10.8
+Chickpeas,legumes & pulses,164,8.9,27,2.6,7.6
+"Chickpeas, air-fried",legumes & pulses,184,9.1,27,5.6,7.6
+"Chickpeas, fried",legumes & pulses,249,8.9,27.8,10.6,7.6
+"Chickpeas, roasted",legumes & pulses,167,8.9,27,2.7,7.6
+"Chickpeas, steamed",legumes & pulses,159,8.9,27,2.6,7.6
+Hummus,legumes & pulses,166,7.9,14,9.6,6.0
+Kidney beans,legumes & pulses,127,8.7,23,0.5,6.4
+"Kidney beans, air-fried",legumes & pulses,147,8.9,23,3.5,6.4
+"Kidney beans, fried",legumes & pulses,212,8.7,23.7,8.5,6.4
+"Kidney beans, roasted",legumes & pulses,130,8.7,23,0.5,6.4
+"Kidney beans, steamed",legumes & pulses,123,8.7,23,0.5,6.4
+Lentils,legumes & pulses,116,9.0,20,0.4,7.9
+"Lentils, air-fried",legumes & pulses,136,9.2,20,3.4,7.9
+"Lentils, fried",legumes & pulses,201,9.0,20.6,8.4,7.9
+"Lentils, roasted",legumes & pulses,118,9.0,20,0.4,7.9
+"Lentils, steamed",legumes & pulses,113,9.0,20,0.4,7.9
+Lima beans,legumes & pulses,115,7.8,21,0.4,7.0
+"Lima beans, air-fried",legumes & pulses,135,8.0,21,3.4,7.0
+"Lima beans, fried",legumes & pulses,200,7.8,21.6,8.4,7.0
+"Lima beans, roasted",legumes & pulses,117,7.8,21,0.4,7.0
+"Lima beans, steamed",legumes & pulses,112,7.8,21,0.4,7.0
+Moong dal,legumes & pulses,105,7.0,19,0.4,7.6
+"Moong dal, air-fried",legumes & pulses,125,7.1,19,3.4,7.6
+"Moong dal, fried",legumes & pulses,190,7.0,19.6,8.4,7.6
+"Moong dal, roasted",legumes & pulses,107,7.0,19,0.4,7.6
+"Moong dal, steamed",legumes & pulses,102,7.0,19,0.4,7.6
+Mung bean sprouts,legumes & pulses,30,3.0,6,0.2,1.8
+Pinto beans,legumes & pulses,143,9.0,26,0.7,9.0
+"Pinto beans, air-fried",legumes & pulses,163,9.2,26,3.7,9.0
+"Pinto beans, fried",legumes & pulses,228,9.0,26.8,8.7,9.0
+"Pinto beans, roasted",legumes & pulses,146,9.0,26,0.7,9.0
+"Pinto beans, steamed",legumes & pulses,139,9.0,26,0.7,9.0
+Soybeans,legumes & pulses,173,16.6,9.9,9.0,6.0
+"Soybeans, air-fried",legumes & pulses,193,16.9,9.9,12.0,6.0
+"Soybeans, fried",legumes & pulses,258,16.6,10.2,17.0,6.0
+"Soybeans, roasted",legumes & pulses,176,16.6,9.9,9.5,6.0
+"Soybeans, steamed",legumes & pulses,168,16.6,9.9,9.0,6.0
+Tofu,legumes & pulses,76,8.1,1.9,4.8,0.3
+"Tofu, air-fried",legumes & pulses,96,8.3,1.9,7.8,0.3
+"Tofu, fried",legumes & pulses,161,8.1,2.0,12.8,0.3
+"Tofu, roasted",legumes & pulses,78,8.1,1.9,5.0,0.3
+"Tofu, steamed",legumes & pulses,74,8.1,1.9,4.8,0.3
+Toor dal,legumes & pulses,116,7.0,20,0.5,3.3
+"Toor dal, air-fried",legumes & pulses,136,7.1,20,3.5,3.3
+"Toor dal, fried",legumes & pulses,201,7.0,20.6,8.5,3.3
+"Toor dal, roasted",legumes & pulses,118,7.0,20,0.5,3.3
+"Toor dal, steamed",legumes & pulses,113,7.0,20,0.5,3.3
+Urad dal,legumes & pulses,116,8.0,19,0.5,6.0
+"Urad dal, air-fried",legumes & pulses,136,8.2,19,3.5,6.0
+"Urad dal, fried",legumes & pulses,201,8.0,19.6,8.5,6.0
+"Urad dal, roasted",legumes & pulses,118,8.0,19,0.5,6.0
+"Urad dal, steamed",legumes & pulses,113,8.0,19,0.5,6.0
+Anchovies,meat & seafood,131,20,0,5,0
+Bacon,meat & seafood,541,37,1.4,42,0
+"Bacon, baked",meat & seafood,568,40.0,1.4,42.8,0
+"Bacon, boiled",meat & seafood,514,37,1.4,39.9,0
+"Bacon, fried",meat & seafood,626,37,1.4,50,0
+"Bacon, grilled",meat & seafood,584,41.4,1.4,39.9,0
+"Bacon, roasted",meat & seafood,552,37,1.4,44.1,0
+"Bacon, smoked",meat & seafood,568,40.7,1.4,44.1,0
+Beef liver,meat & seafood,135,20,3.9,3.6,0
+"Beef liver, baked",meat & seafood,142,21.6,3.9,3.7,0
+"Beef liver, boiled",meat & seafood,128,20,3.9,3.4,0
+"Beef liver, fried",meat & seafood,220,20,4.0,11.6,0
+"Beef liver, grilled",meat & seafood,146,22.4,3.9,3.4,0
+"Beef liver, roasted",meat & seafood,138,20,3.9,3.8,0
+"Beef liver, smoked",meat & seafood,142,22.0,3.9,3.8,0
+Beef sirloin,meat & seafood,183,27,0,8,0
+"Beef sirloin, baked",meat & seafood,192,29.2,0,8.2,0
+"Beef sirloin, boiled",meat & seafood,174,27,0,7.6,0
+"Beef sirloin, fried",meat & seafood,268,27,0,16,0
+"Beef sirloin, grilled",meat & seafood,198,30.2,0,7.6,0
+"Beef sirloin, roasted",meat & seafood,187,27,0,8.4,0
+"Beef sirloin, smoked",meat & seafood,192,29.7,0,8.4,0
+Canned tuna,meat & seafood,116,26,0,1,0
+Chicken breast,meat & seafood,120,22.5,0,2.6,0
+"Chicken breast, baked",meat & seafood,126,24.3,0,2.7,0
+"Chicken breast, boiled",meat & seafood,114,22.5,0,2.5,0
+"Chicken breast, fried",meat & seafood,205,22.5,0,10.6,0
+"Chicken breast, grilled",meat & seafood,130,25.2,0,2.5,0
+"Chicken breast, roasted",meat & seafood,122,22.5,0,2.7,0
+"Chicken breast, smoked",meat & seafood,126,24.8,0,2.7,0
+Chicken drumstick,meat & seafood,172,28,0,6,0
+"Chicken drumstick, baked",meat & seafood,181,30.2,0,6.1,0
+"Chicken drumstick, boiled",meat & seafood,163,28,0,5.7,0
+"Chicken drumstick, fried",meat & seafood,257,28,0,14,0
+"Chicken drumstick, grilled",meat & seafood,186,31.4,0,5.7,0
+"Chicken drumstick, roasted",meat & seafood,175,28,0,6.3,0
+"Chicken drumstick, smoked",meat & seafood,181,30.8,0,6.3,0
+Chicken liver,meat & seafood,119,17,0.5,5,0
+"Chicken liver, baked",meat & seafood,125,18.4,0.5,5.1,0
+"Chicken liver, boiled",meat & seafood,113,17,0.5,4.8,0
+"Chicken liver, fried",meat & seafood,204,17,0.5,13,0
+"Chicken liver, grilled",meat & seafood,129,19.0,0.5,4.8,0
+"Chicken liver, roasted",meat & seafood,121,17,0.5,5.2,0
+"Chicken liver, smoked",meat & seafood,125,18.7,0.5,5.2,0
+Chicken thigh,meat & seafood,119,20,0,4,0
+"Chicken thigh, baked",meat & seafood,125,21.6,0,4.1,0
+"Chicken thigh, boiled",meat & seafood,113,20,0,3.8,0
+"Chicken thigh, fried",meat & seafood,204,20,0,12,0
+"Chicken thigh, grilled",meat & seafood,129,22.4,0,3.8,0
+"Chicken thigh, roasted",meat & seafood,121,20,0,4.2,0
+"Chicken thigh, smoked",meat & seafood,125,22.0,0,4.2,0
+Chicken wings,meat & seafood,203,18,0,14,0
+"Chicken wings, baked",meat & seafood,213,19.4,0,14.3,0
+"Chicken wings, boiled",meat & seafood,193,18,0,13.3,0
+"Chicken wings, fried",meat & seafood,288,18,0,22,0
+"Chicken wings, grilled",meat & seafood,219,20.2,0,13.3,0
+"Chicken wings, roasted",meat & seafood,207,18,0,14.7,0
+"Chicken wings, smoked",meat & seafood,213,19.8,0,14.7,0
+Clams,meat & seafood,86,15,3.6,1.4,0
+"Clams, baked",meat & seafood,90,16.2,3.6,1.4,0
+"Clams, boiled",meat & seafood,82,15,3.6,1.3,0
+"Clams, fried",meat & seafood,171,15,3.7,9.4,0
+"Clams, grilled",meat & seafood,93,16.8,3.6,1.3,0
+"Clams, roasted",meat & seafood,88,15,3.6,1.5,0
+"Clams, smoked",meat & seafood,90,16.5,3.6,1.5,0
+Cod,meat & seafood,82,18,0,0.7,0
+"Cod, baked",meat & seafood,86,19.4,0,0.7,0
+"Cod, boiled",meat & seafood,78,18,0,0.7,0
+"Cod, fried",meat & seafood,167,18,0,8.7,0
+"Cod, grilled",meat & seafood,89,20.2,0,0.7,0
+"Cod, roasted",meat & seafood,84,18,0,0.7,0
+"Cod, smoked",meat & seafood,86,19.8,0,0.7,0
+Crab,meat & seafood,83,18,0,1,0
+"Crab, baked",meat & seafood,87,19.4,0,1.0,0
+"Crab, boiled",meat & seafood,79,18,0,0.9,0
+"Crab, fried",meat & seafood,168,18,0,9,0
+"Crab, grilled",meat & seafood,90,20.2,0,0.9,0
+"Crab, roasted",meat & seafood,85,18,0,1.1,0
+"Crab, smoked",meat & seafood,87,19.8,0,1.1,0
+Duck meat,meat & seafood,337,19,0,28,0
+"Duck meat, baked",meat & seafood,354,20.5,0,28.6,0
+"Duck meat, boiled",meat & seafood,320,19,0,26.6,0
+"Duck meat, fried",meat & seafood,422,19,0,36,0
+"Duck meat, grilled",meat & seafood,364,21.3,0,26.6,0
+"Duck meat, roasted",meat & seafood,344,19,0,29.4,0
+"Duck meat, smoked",meat & seafood,354,20.9,0,29.4,0
+Ground beef,meat & seafood,250,26,0,15,0
+"Ground beef, baked",meat & seafood,262,28.1,0,15.3,0
+"Ground beef, boiled",meat & seafood,238,26,0,14.2,0
+"Ground beef, fried",meat & seafood,335,26,0,23,0
+"Ground beef, grilled",meat & seafood,270,29.1,0,14.2,0
+"Ground beef, roasted",meat & seafood,255,26,0,15.8,0
+"Ground beef, smoked",meat & seafood,262,28.6,0,15.8,0
+Ham,meat & seafood,145,21,1.5,6,0
+"Ham, baked",meat & seafood,152,22.7,1.5,6.1,0
+"Ham, boiled",meat & seafood,138,21,1.5,5.7,0
+"Ham, fried",meat & seafood,230,21,1.5,14,0
+"Ham, grilled",meat & seafood,157,23.5,1.5,5.7,0
+"Ham, roasted",meat & seafood,148,21,1.5,6.3,0
+"Ham, smoked",meat & seafood,152,23.1,1.5,6.3,0
+Lamb chop,meat & seafood,282,25,0,20,0
+"Lamb chop, baked",meat & seafood,296,27.0,0,20.4,0
+"Lamb chop, boiled",meat & seafood,268,25,0,19.0,0
+"Lamb chop, fried",meat & seafood,367,25,0,28,0
+"Lamb chop, grilled",meat & seafood,305,28.0,0,19.0,0
+"Lamb chop, roasted",meat & seafood,288,25,0,21.0,0
+"Lamb chop, smoked",meat & seafood,296,27.5,0,21.0,0
+Lean beef,meat & seafood,143,21.8,0,5.9,0
+"Lean beef, baked",meat & seafood,150,23.5,0,6.0,0
+"Lean beef, boiled",meat & seafood,136,21.8,0,5.6,0
+"Lean beef, fried",meat & seafood,228,21.8,0,13.9,0
+"Lean beef, grilled",meat & seafood,154,24.4,0,5.6,0
+"Lean beef, roasted",meat & seafood,146,21.8,0,6.2,0
+"Lean beef, smoked",meat & seafood,150,24.0,0,6.2,0
+Lobster,meat & seafood,89,19,0,0.9,0
+"Lobster, baked",meat & seafood,93,20.5,0,0.9,0
+"Lobster, boiled",meat & seafood,85,19,0,0.9,0
+"Lobster, fried",meat & seafood,174,19,0,8.9,0
+"Lobster, grilled",meat & seafood,96,21.3,0,0.9,0
+"Lobster, roasted",meat & seafood,91,19,0,0.9,0
+"Lobster, smoked",meat & seafood,93,20.9,0,0.9,0
+Mackerel,meat & seafood,205,19,0,14,0
+"Mackerel, baked",meat & seafood,215,20.5,0,14.3,0
+"Mackerel, boiled",meat & seafood,195,19,0,13.3,0
+"Mackerel, fried",meat & seafood,290,19,0,22,0
+"Mackerel, grilled",meat & seafood,221,21.3,0,13.3,0
+"Mackerel, roasted",meat & seafood,209,19,0,14.7,0
+"Mackerel, smoked",meat & seafood,215,20.9,0,14.7,0
+Mutton,meat & seafood,250,25,0,17,0
+"Mutton, baked",meat & seafood,262,27.0,0,17.3,0
+"Mutton, boiled",meat & seafood,238,25,0,16.1,0
+"Mutton, fried",meat & seafood,335,25,0,25,0
+"Mutton, grilled",meat & seafood,270,28.0,0,16.1,0
+"Mutton, roasted",meat & seafood,255,25,0,17.9,0
+"Mutton, smoked",meat & seafood,262,27.5,0,17.9,0
+Oysters,meat & seafood,68,7,4,2.5,0
+"Oysters, baked",meat & seafood,71,7.6,4,2.5,0
+"Oysters, boiled",meat & seafood,65,7,4,2.4,0
+"Oysters, fried",meat & seafood,153,7,4.1,10.5,0
+"Oysters, grilled",meat & seafood,73,7.8,4,2.4,0
+"Oysters, roasted",meat & seafood,69,7,4,2.6,0
+"Oysters, smoked",meat & seafood,71,7.7,4,2.6,0
+Pomfret,meat & seafood,97,16,0,3.4,0
+"Pomfret, baked",meat & seafood,102,17.3,0,3.5,0
+"Pomfret, boiled",meat & seafood,92,16,0,3.2,0
+"Pomfret, fried",meat & seafood,182,16,0,11.4,0
+"Pomfret, grilled",meat & seafood,105,17.9,0,3.2,0
+"Pomfret, roasted",meat & seafood,99,16,0,3.6,0
+"Pomfret, smoked",meat & seafood,102,17.6,0,3.6,0
+Pork belly,meat & seafood,518,9,0,53,0
+"Pork belly, baked",meat & seafood,544,9.7,0,54.1,0
+"Pork belly, boiled",meat & seafood,492,9,0,50.3,0
+"Pork belly, fried",meat & seafood,603,9,0,61,0
+"Pork belly, grilled",meat & seafood,559,10.1,0,50.3,0
+"Pork belly, roasted",meat & seafood,528,9,0,55.7,0
+"Pork belly, smoked",meat & seafood,544,9.9,0,55.7,0
+Pork loin,meat & seafood,143,21,0,6,0
+"Pork loin, baked",meat & seafood,150,22.7,0,6.1,0
+"Pork loin, boiled",meat & seafood,136,21,0,5.7,0
+"Pork loin, fried",meat & seafood,228,21,0,14,0
+"Pork loin, grilled",meat & seafood,154,23.5,0,5.7,0
+"Pork loin, roasted",meat & seafood,146,21,0,6.3,0
+"Pork loin, smoked",meat & seafood,150,23.1,0,6.3,0
+Rohu fish,meat & seafood,97,17,0,2.8,0
+"Rohu fish, baked",meat & seafood,102,18.4,0,2.9,0
+"Rohu fish, boiled",meat & seafood,92,17,0,2.7,0
+"Rohu fish, fried",meat & seafood,182,17,0,10.8,0
+"Rohu fish, grilled",meat & seafood,105,19.0,0,2.7,0
+"Rohu fish, roasted",meat & seafood,99,17,0,2.9,0
+"Rohu fish, smoked",meat & seafood,102,18.7,0,2.9,0
+Salmon,meat & seafood,208,20,0,13,0
+"Salmon, baked",meat & seafood,218,21.6,0,13.3,0
+"Salmon, boiled",meat & seafood,198,20,0,12.3,0
+"Salmon, fried",meat & seafood,293,20,0,21,0
+"Salmon, grilled",meat & seafood,225,22.4,0,12.3,0
+"Salmon, roasted",meat & seafood,212,20,0,13.7,0
+"Salmon, smoked",meat & seafood,218,22.0,0,13.7,0
+Sardines,meat & seafood,208,25,0,11,0
+"Sardines, baked",meat & seafood,218,27.0,0,11.2,0
+"Sardines, boiled",meat & seafood,198,25,0,10.4,0
+"Sardines, fried",meat & seafood,293,25,0,19,0
+"Sardines, grilled",meat & seafood,225,28.0,0,10.4,0
+"Sardines, roasted",meat & seafood,212,25,0,11.6,0
+"Sardines, smoked",meat & seafood,218,27.5,0,11.6,0
+Shrimp,meat & seafood,99,24,0.2,0.3,0
+"Shrimp, baked",meat & seafood,104,25.9,0.2,0.3,0
+"Shrimp, boiled",meat & seafood,94,24,0.2,0.3,0
+"Shrimp, fried",meat & seafood,184,24,0.2,8.3,0
+"Shrimp, grilled",meat & seafood,107,26.9,0.2,0.3,0
+"Shrimp, roasted",meat & seafood,101,24,0.2,0.3,0
+"Shrimp, smoked",meat & seafood,104,26.4,0.2,0.3,0
+Squid,meat & seafood,92,16,3.1,1.4,0
+"Squid, baked",meat & seafood,97,17.3,3.1,1.4,0
+"Squid, boiled",meat & seafood,87,16,3.1,1.3,0
+"Squid, fried",meat & seafood,177,16,3.2,9.4,0
+"Squid, grilled",meat & seafood,99,17.9,3.1,1.3,0
+"Squid, roasted",meat & seafood,94,16,3.1,1.5,0
+"Squid, smoked",meat & seafood,97,17.6,3.1,1.5,0
+Tilapia,meat & seafood,96,20,0,1.7,0
+"Tilapia, baked",meat & seafood,101,21.6,0,1.7,0
+"Tilapia, boiled",meat & seafood,91,20,0,1.6,0
+"Tilapia, fried",meat & seafood,181,20,0,9.7,0
+"Tilapia, grilled",meat & seafood,104,22.4,0,1.6,0
+"Tilapia, roasted",meat & seafood,98,20,0,1.8,0
+"Tilapia, smoked",meat & seafood,101,22.0,0,1.8,0
+Tuna,meat & seafood,144,23,0,4.9,0
+"Tuna, baked",meat & seafood,151,24.8,0,5.0,0
+"Tuna, boiled",meat & seafood,137,23,0,4.7,0
+"Tuna, fried",meat & seafood,229,23,0,12.9,0
+"Tuna, grilled",meat & seafood,156,25.8,0,4.7,0
+"Tuna, roasted",meat & seafood,147,23,0,5.1,0
+"Tuna, smoked",meat & seafood,151,25.3,0,5.1,0
+Turkey breast,meat & seafood,135,30,0,0.7,0
+"Turkey breast, baked",meat & seafood,142,32.4,0,0.7,0
+"Turkey breast, boiled",meat & seafood,128,30,0,0.7,0
+"Turkey breast, fried",meat & seafood,220,30,0,8.7,0
+"Turkey breast, grilled",meat & seafood,146,33.6,0,0.7,0
+"Turkey breast, roasted",meat & seafood,138,30,0,0.7,0
+"Turkey breast, smoked",meat & seafood,142,33.0,0,0.7,0
+Turkey thigh,meat & seafood,160,22,0,8,0
+"Turkey thigh, baked",meat & seafood,168,23.8,0,8.2,0
+"Turkey thigh, boiled",meat & seafood,152,22,0,7.6,0
+"Turkey thigh, fried",meat & seafood,245,22,0,16,0
+"Turkey thigh, grilled",meat & seafood,173,24.6,0,7.6,0
+"Turkey thigh, roasted",meat & seafood,163,22,0,8.4,0
+"Turkey thigh, smoked",meat & seafood,168,24.2,0,8.4,0
+Venison,meat & seafood,158,30,0,3.2,0
+"Venison, baked",meat & seafood,166,32.4,0,3.3,0
+"Venison, boiled",meat & seafood,150,30,0,3.0,0
+"Venison, fried",meat & seafood,243,30,0,11.2,0
+"Venison, grilled",meat & seafood,171,33.6,0,3.0,0
+"Venison, roasted",meat & seafood,161,30,0,3.4,0
+"Venison, smoked",meat & seafood,166,33.0,0,3.4,0
+Almond butter,nuts & seeds,614,21,19,56,10
+Almonds,nuts & seeds,579,21,22,50,12.5
+"Almonds, honey-roasted",nuts & seeds,604,21,28,50,12.5
+"Almonds, roasted",nuts & seeds,591,21,22,52.5,12.5
+"Almonds, toasted",nuts & seeds,596,21,22,50,12.5
+Brazil nuts,nuts & seeds,656,14,12,66,7.5
+"Brazil nuts, honey-roasted",nuts & seeds,681,14,18,66,7.5
+"Brazil nuts, roasted",nuts & seeds,669,14,12,69.3,7.5
+"Brazil nuts, toasted",nuts & seeds,676,14,12,66,7.5
+Cashews,nuts & seeds,553,18,30,44,3.3
+"Cashews, honey-roasted",nuts & seeds,578,18,36,44,3.3
+"Cashews, roasted",nuts & seeds,564,18,30,46.2,3.3
+"Cashews, toasted",nuts & seeds,570,18,30,44,3.3
+Chia seeds,nuts & seeds,486,17,42,31,34
+"Chia seeds, honey-roasted",nuts & seeds,511,17,48,31,34
+"Chia seeds, roasted",nuts & seeds,496,17,42,32.6,34
+"Chia seeds, toasted",nuts & seeds,501,17,42,31,34
+Flaxseeds,nuts & seeds,534,18,29,42,27
+"Flaxseeds, honey-roasted",nuts & seeds,559,18,35,42,27
+"Flaxseeds, roasted",nuts & seeds,545,18,29,44.1,27
+"Flaxseeds, toasted",nuts & seeds,550,18,29,42,27
+Hazelnuts,nuts & seeds,628,15,17,61,9.7
+"Hazelnuts, honey-roasted",nuts & seeds,653,15,23,61,9.7
+"Hazelnuts, roasted",nuts & seeds,641,15,17,64.0,9.7
+"Hazelnuts, toasted",nuts & seeds,647,15,17,61,9.7
+Macadamia nuts,nuts & seeds,718,7.9,14,76,8.6
+"Macadamia nuts, honey-roasted",nuts & seeds,743,7.9,20,76,8.6
+"Macadamia nuts, roasted",nuts & seeds,732,7.9,14,79.8,8.6
+"Macadamia nuts, toasted",nuts & seeds,740,7.9,14,76,8.6
+Peanut butter,nuts & seeds,588,25,20,50,6.0
+Peanuts,nuts & seeds,567,26,16,49,8.5
+"Peanuts, honey-roasted",nuts & seeds,592,26,22,49,8.5
+"Peanuts, roasted",nuts & seeds,578,26,16,51.5,8.5
+"Peanuts, toasted",nuts & seeds,584,26,16,49,8.5
+Pecans,nuts & seeds,691,9.2,14,72,9.6
+"Pecans, honey-roasted",nuts & seeds,716,9.2,20,72,9.6
+"Pecans, roasted",nuts & seeds,705,9.2,14,75.6,9.6
+"Pecans, toasted",nuts & seeds,712,9.2,14,72,9.6
+Pistachios,nuts & seeds,562,20,28,45,10.6
+"Pistachios, honey-roasted",nuts & seeds,587,20,34,45,10.6
+"Pistachios, roasted",nuts & seeds,573,20,28,47.2,10.6
+"Pistachios, toasted",nuts & seeds,579,20,28,45,10.6
+Pumpkin seeds,nuts & seeds,559,30,11,49,6.0
+"Pumpkin seeds, honey-roasted",nuts & seeds,584,30,17,49,6.0
+"Pumpkin seeds, roasted",nuts & seeds,570,30,11,51.5,6.0
+"Pumpkin seeds, toasted",nuts & seeds,576,30,11,49,6.0
+Sesame seeds,nuts & seeds,573,18,23,50,12
+"Sesame seeds, honey-roasted",nuts & seeds,598,18,29,50,12
+"Sesame seeds, roasted",nuts & seeds,584,18,23,52.5,12
+"Sesame seeds, toasted",nuts & seeds,590,18,23,50,12
+Sunflower seeds,nuts & seeds,584,21,20,51,8.6
+"Sunflower seeds, honey-roasted",nuts & seeds,609,21,26,51,8.6
+"Sunflower seeds, roasted",nuts & seeds,596,21,20,53.6,8.6
+"Sunflower seeds, toasted",nuts & seeds,602,21,20,51,8.6
+Walnuts,nuts & seeds,654,15,14,65,6.7
+"Walnuts, honey-roasted",nuts & seeds,679,15,20,65,6.7
+"Walnuts, roasted",nuts & seeds,667,15,14,68.2,6.7
+"Walnuts, toasted",nuts & seeds,674,15,14,65,6.7
+Asparagus,vegetables,20,2.2,3.9,0.1,2.1
+"Asparagus, boiled",vegetables,19,2.2,3.9,0.1,1.9
+"Asparagus, roasted",vegetables,20,2.2,3.9,0.1,2.1
+"Asparagus, steamed",vegetables,19,2.2,3.9,0.1,2.1
+"Asparagus, stir-fried",vegetables,60,2.2,3.9,4.1,2.1
+Bamboo shoots,vegetables,27,2.6,5.2,0.3,2.2
+"Bamboo shoots, boiled",vegetables,26,2.6,5.2,0.3,2.0
+"Bamboo shoots, roasted",vegetables,28,2.6,5.2,0.3,2.2
+"Bamboo shoots, steamed",vegetables,26,2.6,5.2,0.3,2.2
+"Bamboo shoots, stir-fried",vegetables,67,2.6,5.2,4.3,2.2
+Beetroot,vegetables,43,1.6,10,0.2,2.8
+"Beetroot, boiled",vegetables,41,1.6,10,0.2,2.5
+"Beetroot, roasted",vegetables,44,1.6,10,0.2,2.8
+"Beetroot, steamed",vegetables,42,1.6,10,0.2,2.8
+"Beetroot, stir-fried",vegetables,83,1.6,10,4.2,2.8
+Bitter gourd,vegetables,17,1.0,3.7,0.2,2.8
+"Bitter gourd, boiled",vegetables,16,1.0,3.7,0.2,2.5
+"Bitter gourd, roasted",vegetables,17,1.0,3.7,0.2,2.8
+"Bitter gourd, steamed",vegetables,16,1.0,3.7,0.2,2.8
+"Bitter gourd, stir-fried",vegetables,57,1.0,3.7,4.2,2.8
+Bottle gourd,vegetables,14,0.6,3.4,0.1,0.5
+"Bottle gourd, boiled",vegetables,13,0.6,3.4,0.1,0.5
+"Bottle gourd, roasted",vegetables,14,0.6,3.4,0.1,0.5
+"Bottle gourd, steamed",vegetables,14,0.6,3.4,0.1,0.5
+"Bottle gourd, stir-fried",vegetables,54,0.6,3.4,4.1,0.5
+Brinjal,vegetables,25,1.0,5.9,0.2,3.0
+"Brinjal, boiled",vegetables,24,1.0,5.9,0.2,2.7
+"Brinjal, roasted",vegetables,26,1.0,5.9,0.2,3.0
+"Brinjal, steamed",vegetables,24,1.0,5.9,0.2,3.0
+"Brinjal, stir-fried",vegetables,65,1.0,5.9,4.2,3.0
+Broccoli,vegetables,34,2.8,7,0.4,2.6
+"Broccoli, boiled",vegetables,32,2.8,7,0.4,2.3
+"Broccoli, roasted",vegetables,35,2.8,7,0.4,2.6
+"Broccoli, steamed",vegetables,33,2.8,7,0.4,2.6
+"Broccoli, stir-fried",vegetables,74,2.8,7,4.4,2.6
+Brussels sprouts,vegetables,43,3.4,9,0.3,3.8
+"Brussels sprouts, boiled",vegetables,41,3.4,9,0.3,3.4
+"Brussels sprouts, roasted",vegetables,44,3.4,9,0.3,3.8
+"Brussels sprouts, steamed",vegetables,42,3.4,9,0.3,3.8
+"Brussels sprouts, stir-fried",vegetables,83,3.4,9,4.3,3.8
+Cabbage,vegetables,25,1.3,5.8,0.1,2.5
+"Cabbage, boiled",vegetables,24,1.3,5.8,0.1,2.2
+"Cabbage, roasted",vegetables,26,1.3,5.8,0.1,2.5
+"Cabbage, steamed",vegetables,24,1.3,5.8,0.1,2.5
+"Cabbage, stir-fried",vegetables,65,1.3,5.8,4.1,2.5
+Capsicum,vegetables,31,1.0,6,0.3,2.1
+"Capsicum, boiled",vegetables,29,1.0,6,0.3,1.9
+"Capsicum, roasted",vegetables,32,1.0,6,0.3,2.1
+"Capsicum, steamed",vegetables,30,1.0,6,0.3,2.1
+"Capsicum, stir-fried",vegetables,71,1.0,6,4.3,2.1
+Carrot,vegetables,41,0.9,10,0.2,2.8
+"Carrot, boiled",vegetables,39,0.9,10,0.2,2.5
+"Carrot, roasted",vegetables,42,0.9,10,0.2,2.8
+"Carrot, steamed",vegetables,40,0.9,10,0.2,2.8
+"Carrot, stir-fried",vegetables,81,0.9,10,4.2,2.8
+Cauliflower,vegetables,25,1.9,5,0.3,2.0
+"Cauliflower, boiled",vegetables,24,1.9,5,0.3,1.8
+"Cauliflower, roasted",vegetables,26,1.9,5,0.3,2.0
+"Cauliflower, steamed",vegetables,24,1.9,5,0.3,2.0
+"Cauliflower, stir-fried",vegetables,65,1.9,5,4.3,2.0
+Celery,vegetables,16,0.7,3.0,0.2,1.6
+"Celery, boiled",vegetables,15,0.7,3.0,0.2,1.4
+"Celery, roasted",vegetables,16,0.7,3.0,0.2,1.6
+"Celery, steamed",vegetables,16,0.7,3.0,0.2,1.6
+"Celery, stir-fried",vegetables,56,0.7,3.0,4.2,1.6
+Chayote,vegetables,19,0.8,4.5,0.1,1.7
+"Chayote, boiled",vegetables,18,0.8,4.5,0.1,1.5
+"Chayote, roasted",vegetables,19,0.8,4.5,0.1,1.7
+"Chayote, steamed",vegetables,18,0.8,4.5,0.1,1.7
+"Chayote, stir-fried",vegetables,59,0.8,4.5,4.1,1.7
+Cluster beans,vegetables,32,3.2,7,0.2,3.2
+"Cluster beans, boiled",vegetables,30,3.2,7,0.2,2.9
+"Cluster beans, roasted",vegetables,33,3.2,7,0.2,3.2
+"Cluster beans, steamed",vegetables,31,3.2,7,0.2,3.2
+"Cluster beans, stir-fried",vegetables,72,3.2,7,4.2,3.2
+Colocasia,vegetables,112,1.5,26,0.2,4.1
+"Colocasia, boiled",vegetables,106,1.5,26,0.2,3.7
+"Colocasia, roasted",vegetables,114,1.5,26,0.2,4.1
+"Colocasia, steamed",vegetables,109,1.5,26,0.2,4.1
+"Colocasia, stir-fried",vegetables,152,1.5,26,4.2,4.1
+Coriander leaves,vegetables,23,2.1,3.7,0.5,2.8
+"Coriander leaves, boiled",vegetables,22,2.1,3.7,0.5,2.5
+"Coriander leaves, roasted",vegetables,23,2.1,3.7,0.5,2.8
+"Coriander leaves, steamed",vegetables,22,2.1,3.7,0.5,2.8
+"Coriander leaves, stir-fried",vegetables,63,2.1,3.7,4.5,2.8
+Cucumber,vegetables,15,0.7,3.6,0.1,0.5
+"Cucumber, boiled",vegetables,14,0.7,3.6,0.1,0.5
+"Cucumber, roasted",vegetables,15,0.7,3.6,0.1,0.5
+"Cucumber, steamed",vegetables,15,0.7,3.6,0.1,0.5
+"Cucumber, stir-fried",vegetables,55,0.7,3.6,4.1,0.5
+Drumstick,vegetables,37,2.1,8.5,0.2,3.2
+"Drumstick, boiled",vegetables,35,2.1,8.5,0.2,2.9
+"Drumstick, roasted",vegetables,38,2.1,8.5,0.2,3.2
+"Drumstick, steamed",vegetables,36,2.1,8.5,0.2,3.2
+"Drumstick, stir-fried",vegetables,77,2.1,8.5,4.2,3.2
+Fenugreek leaves,vegetables,49,4.4,6,0.9,1.1
+"Fenugreek leaves, boiled",vegetables,47,4.4,6,0.9,1.0
+"Fenugreek leaves, roasted",vegetables,50,4.4,6,0.9,1.1
+"Fenugreek leaves, steamed",vegetables,48,4.4,6,0.9,1.1
+"Fenugreek leaves, stir-fried",vegetables,89,4.4,6,4.9,1.1
+Garlic,vegetables,149,6.4,33,0.5,2.1
+"Garlic, boiled",vegetables,142,6.4,33,0.5,1.9
+"Garlic, roasted",vegetables,152,6.4,33,0.5,2.1
+"Garlic, steamed",vegetables,145,6.4,33,0.5,2.1
+"Garlic, stir-fried",vegetables,189,6.4,33,4.5,2.1
+Ginger,vegetables,80,1.8,18,0.8,2.0
+"Ginger, boiled",vegetables,76,1.8,18,0.8,1.8
+"Ginger, roasted",vegetables,82,1.8,18,0.8,2.0
+"Ginger, steamed",vegetables,78,1.8,18,0.8,2.0
+"Ginger, stir-fried",vegetables,120,1.8,18,4.8,2.0
+Green peas,vegetables,81,5.4,14,0.4,5.1
+"Green peas, boiled",vegetables,77,5.4,14,0.4,4.6
+"Green peas, roasted",vegetables,83,5.4,14,0.4,5.1
+"Green peas, steamed",vegetables,79,5.4,14,0.4,5.1
+"Green peas, stir-fried",vegetables,121,5.4,14,4.4,5.1
+Jicama,vegetables,38,0.7,9,0.1,4.9
+"Jicama, boiled",vegetables,36,0.7,9,0.1,4.4
+"Jicama, roasted",vegetables,39,0.7,9,0.1,4.9
+"Jicama, steamed",vegetables,37,0.7,9,0.1,4.9
+"Jicama, stir-fried",vegetables,78,0.7,9,4.1,4.9
+Kale,vegetables,49,4.3,9,0.9,3.6
+"Kale, boiled",vegetables,47,4.3,9,0.9,3.2
+"Kale, roasted",vegetables,50,4.3,9,0.9,3.6
+"Kale, steamed",vegetables,48,4.3,9,0.9,3.6
+"Kale, stir-fried",vegetables,89,4.3,9,4.9,3.6
+Leek,vegetables,61,1.5,14,0.3,1.8
+"Leek, boiled",vegetables,58,1.5,14,0.3,1.6
+"Leek, roasted",vegetables,62,1.5,14,0.3,1.8
+"Leek, steamed",vegetables,59,1.5,14,0.3,1.8
+"Leek, stir-fried",vegetables,101,1.5,14,4.3,1.8
+Lettuce,vegetables,15,1.4,2.9,0.2,1.3
+"Lettuce, boiled",vegetables,14,1.4,2.9,0.2,1.2
+"Lettuce, roasted",vegetables,15,1.4,2.9,0.2,1.3
+"Lettuce, steamed",vegetables,15,1.4,2.9,0.2,1.3
+"Lettuce, stir-fried",vegetables,55,1.4,2.9,4.2,1.3
+Lotus root,vegetables,74,2.6,17,0.1,4.9
+"Lotus root, boiled",vegetables,70,2.6,17,0.1,4.4
+"Lotus root, roasted",vegetables,75,2.6,17,0.1,4.9
+"Lotus root, steamed",vegetables,72,2.6,17,0.1,4.9
+"Lotus root, stir-fried",vegetables,114,2.6,17,4.1,4.9
+Mint,vegetables,44,3.3,8.4,0.7,6.8
+"Mint, boiled",vegetables,42,3.3,8.4,0.7,6.1
+"Mint, roasted",vegetables,45,3.3,8.4,0.7,6.8
+"Mint, steamed",vegetables,43,3.3,8.4,0.7,6.8
+"Mint, stir-fried",vegetables,84,3.3,8.4,4.7,6.8
+Mushroom,vegetables,22,3.1,3.3,0.3,1.0
+"Mushroom, boiled",vegetables,21,3.1,3.3,0.3,0.9
+"Mushroom, roasted",vegetables,22,3.1,3.3,0.3,1.0
+"Mushroom, steamed",vegetables,21,3.1,3.3,0.3,1.0
+"Mushroom, stir-fried",vegetables,62,3.1,3.3,4.3,1.0
+Okra,vegetables,33,1.9,7.5,0.2,3.2
+"Okra, boiled",vegetables,31,1.9,7.5,0.2,2.9
+"Okra, roasted",vegetables,34,1.9,7.5,0.2,3.2
+"Okra, steamed",vegetables,32,1.9,7.5,0.2,3.2
+"Okra, stir-fried",vegetables,73,1.9,7.5,4.2,3.2
+Onion,vegetables,40,1.1,9.3,0.1,1.7
+"Onion, boiled",vegetables,38,1.1,9.3,0.1,1.5
+"Onion, roasted",vegetables,41,1.1,9.3,0.1,1.7
+"Onion, steamed",vegetables,39,1.1,9.3,0.1,1.7
+"Onion, stir-fried",vegetables,80,1.1,9.3,4.1,1.7
+Parsnip,vegetables,75,1.2,18,0.3,4.9
+"Parsnip, boiled",vegetables,71,1.2,18,0.3,4.4
+"Parsnip, roasted",vegetables,76,1.2,18,0.3,4.9
+"Parsnip, steamed",vegetables,73,1.2,18,0.3,4.9
+"Parsnip, stir-fried",vegetables,115,1.2,18,4.3,4.9
+Potato,vegetables,77,2.0,17,0.1,2.2
+"Potato, boiled",vegetables,73,2.0,17,0.1,2.0
+"Potato, roasted",vegetables,79,2.0,17,0.1,2.2
+"Potato, steamed",vegetables,75,2.0,17,0.1,2.2
+"Potato, stir-fried",vegetables,117,2.0,17,4.1,2.2
+Pumpkin,vegetables,26,1.0,6.5,0.1,0.5
+"Pumpkin, boiled",vegetables,25,1.0,6.5,0.1,0.5
+"Pumpkin, roasted",vegetables,27,1.0,6.5,0.1,0.5
+"Pumpkin, steamed",vegetables,25,1.0,6.5,0.1,0.5
+"Pumpkin, stir-fried",vegetables,66,1.0,6.5,4.1,0.5
+Radish,vegetables,16,0.7,3.4,0.1,1.6
+"Radish, boiled",vegetables,15,0.7,3.4,0.1,1.4
+"Radish, roasted",vegetables,16,0.7,3.4,0.1,1.6
+"Radish, steamed",vegetables,16,0.7,3.4,0.1,1.6
+"Radish, stir-fried",vegetables,56,0.7,3.4,4.1,1.6
+Red cabbage,vegetables,31,1.4,7.4,0.2,2.1
+"Red cabbage, boiled",vegetables,29,1.4,7.4,0.2,1.9
+"Red cabbage, roasted",vegetables,32,1.4,7.4,0.2,2.1
+"Red cabbage, steamed",vegetables,30,1.4,7.4,0.2,2.1
+"Red cabbage, stir-fried",vegetables,71,1.4,7.4,4.2,2.1
+Ridge gourd,vegetables,20,1.2,3.4,0.2,0.5
+"Ridge gourd, boiled",vegetables,19,1.2,3.4,0.2,0.5
+"Ridge gourd, roasted",vegetables,20,1.2,3.4,0.2,0.5
+"Ridge gourd, steamed",vegetables,19,1.2,3.4,0.2,0.5
+"Ridge gourd, stir-fried",vegetables,60,1.2,3.4,4.2,0.5
+Snow peas,vegetables,42,2.8,7.6,0.2,2.6
+"Snow peas, boiled",vegetables,40,2.8,7.6,0.2,2.3
+"Snow peas, roasted",vegetables,43,2.8,7.6,0.2,2.6
+"Snow peas, steamed",vegetables,41,2.8,7.6,0.2,2.6
+"Snow peas, stir-fried",vegetables,82,2.8,7.6,4.2,2.6
+Spinach,vegetables,23,2.9,3.6,0.4,2.2
+Spinach leaves,vegetables,23,2.9,3.6,0.4,2.2
+"Spinach leaves, boiled",vegetables,22,2.9,3.6,0.4,2.0
+"Spinach leaves, roasted",vegetables,23,2.9,3.6,0.4,2.2
+"Spinach leaves, steamed",vegetables,22,2.9,3.6,0.4,2.2
+"Spinach leaves, stir-fried",vegetables,63,2.9,3.6,4.4,2.2
+"Spinach, boiled",vegetables,22,2.9,3.6,0.4,2.0
+"Spinach, roasted",vegetables,23,2.9,3.6,0.4,2.2
+"Spinach, steamed",vegetables,22,2.9,3.6,0.4,2.2
+"Spinach, stir-fried",vegetables,63,2.9,3.6,4.4,2.2
+Spring onion,vegetables,32,1.8,7.3,0.2,2.6
+"Spring onion, boiled",vegetables,30,1.8,7.3,0.2,2.3
+"Spring onion, roasted",vegetables,33,1.8,7.3,0.2,2.6
+"Spring onion, steamed",vegetables,31,1.8,7.3,0.2,2.6
+"Spring onion, stir-fried",vegetables,72,1.8,7.3,4.2,2.6
+Sweet corn,vegetables,86,3.3,19,1.4,2.7
+"Sweet corn, boiled",vegetables,82,3.3,19,1.3,2.4
+"Sweet corn, roasted",vegetables,88,3.3,19,1.5,2.7
+"Sweet corn, steamed",vegetables,83,3.3,19,1.4,2.7
+"Sweet corn, stir-fried",vegetables,126,3.3,19,5.4,2.7
+Sweet potato,vegetables,86,1.6,20,0.1,3.0
+"Sweet potato, boiled",vegetables,82,1.6,20,0.1,2.7
+"Sweet potato, roasted",vegetables,88,1.6,20,0.1,3.0
+"Sweet potato, steamed",vegetables,83,1.6,20,0.1,3.0
+"Sweet potato, stir-fried",vegetables,126,1.6,20,4.1,3.0
+Tomato,vegetables,18,0.9,3.9,0.2,1.2
+"Tomato, boiled",vegetables,17,0.9,3.9,0.2,1.1
+"Tomato, roasted",vegetables,18,0.9,3.9,0.2,1.2
+"Tomato, steamed",vegetables,17,0.9,3.9,0.2,1.2
+"Tomato, stir-fried",vegetables,58,0.9,3.9,4.2,1.2
+Turnip,vegetables,28,0.9,6.4,0.1,1.8
+"Turnip, boiled",vegetables,27,0.9,6.4,0.1,1.6
+"Turnip, roasted",vegetables,29,0.9,6.4,0.1,1.8
+"Turnip, steamed",vegetables,27,0.9,6.4,0.1,1.8
+"Turnip, stir-fried",vegetables,68,0.9,6.4,4.1,1.8
+Water chestnut,vegetables,97,1.4,24,0.1,3.0
+"Water chestnut, boiled",vegetables,92,1.4,24,0.1,2.7
+"Water chestnut, roasted",vegetables,99,1.4,24,0.1,3.0
+"Water chestnut, steamed",vegetables,94,1.4,24,0.1,3.0
+"Water chestnut, stir-fried",vegetables,137,1.4,24,4.1,3.0
+Yam,vegetables,118,1.5,28,0.2,4.1
+"Yam, boiled",vegetables,112,1.5,28,0.2,3.7
+"Yam, roasted",vegetables,120,1.5,28,0.2,4.1
+"Yam, steamed",vegetables,114,1.5,28,0.2,4.1
+"Yam, stir-fried",vegetables,158,1.5,28,4.2,4.1
+Yellow squash,vegetables,16,1.2,3.4,0.2,1.0
+"Yellow squash, boiled",vegetables,15,1.2,3.4,0.2,0.9
+"Yellow squash, roasted",vegetables,16,1.2,3.4,0.2,1.0
+"Yellow squash, steamed",vegetables,16,1.2,3.4,0.2,1.0
+"Yellow squash, stir-fried",vegetables,56,1.2,3.4,4.2,1.0
+Zucchini,vegetables,17,1.2,3.1,0.3,1.0
+"Zucchini, boiled",vegetables,16,1.2,3.1,0.3,0.9
+"Zucchini, roasted",vegetables,17,1.2,3.1,0.3,1.0
+"Zucchini, steamed",vegetables,16,1.2,3.1,0.3,1.0
+"Zucchini, stir-fried",vegetables,57,1.2,3.1,4.3,1.0
